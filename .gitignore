@@ -1,0 +1,10 @@
+# Llaves SSH y secretos (NUNCA versionar)
+id_rsa
+id_rsa.pub
+*.pem
+*.key
+
+# Sistema
+Thumbs.db
+.DS_Store
+desktop.ini

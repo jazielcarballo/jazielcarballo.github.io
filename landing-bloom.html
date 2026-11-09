@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Cursos de IA Generativa para Docentes · Taxonomía de Bloom | Jaziel Carballo</title>
+<meta name="description" content="Capacitación en IA Generativa para docentes estructurada con la Taxonomía de Bloom. Para escuelas de nivel básico, medio superior y superior. Cursos básico (3h), intermedio (6h) y avanzado (9h), presenciales o en línea." />
+
+<!-- Favicon -->
+<link rel="icon" type="image/png" href="icono.png" />
+<link rel="apple-touch-icon" href="icono.png" />
+
+<!-- SEO / SEM -->
+<link rel="canonical" href="https://jazielcarballo.com/" />
+<meta name="author" content="Jaziel Carballo" />
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+<meta name="keywords" content="cursos de IA para docentes, inteligencia artificial generativa para educación, capacitación docente IA, ChatGPT para maestros, Gemini para docentes, Claude para docentes, IA en el aula, taller de IA para escuelas, formación docente IA, Taxonomía de Bloom, Mérida, Yucatán, México" />
+<meta name="language" content="es" />
+<meta name="theme-color" content="#C7613F" />
+
+<!-- Geo -->
+<meta name="geo.region" content="MX-YUC" />
+<meta name="geo.placename" content="Mérida, Yucatán, México" />
+<meta name="geo.position" content="20.9674;-89.5926" />
+<meta name="ICBM" content="20.9674, -89.5926" />
+
+<!-- Open Graph (previsualización al compartir el enlace) -->
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="es_MX" />
+<meta property="og:site_name" content="Jaziel Carballo · IA Generativa para Docentes" />
+<meta property="og:title" content="Cursos de IA Generativa para Docentes | Jaziel Carballo" />
+<meta property="og:description" content="Capacitación en IA Generativa para docentes estructurada con la Taxonomía de Bloom. Cursos de 3, 6 y 9 horas, presenciales o en línea, para escuelas de nivel básico a superior." />
+<meta property="og:url" content="https://jazielcarballo.com/" />
+<meta property="og:image" content="https://jazielcarballo.com/og-image.jpg" />
+<meta property="og:image:alt" content="Cursos de IA Generativa para Docentes impartidos por Jaziel Carballo" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Cursos de IA Generativa para Docentes | Jaziel Carballo" />
+<meta name="twitter:description" content="Cursos de IA Generativa para docentes con la Taxonomía de Bloom. 3, 6 y 9 horas, presenciales o en línea, para escuelas de nivel básico a superior." />
+<meta name="twitter:image" content="https://jazielcarballo.com/og-image.jpg" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --paper:#F0EEE6;
+    --paper-2:#F7F5EF;
+    --card:#FBFAF6;
+    --clay:#C7613F;
+    --clay-soft:#D9876B;
+    --clay-wash:#F2E4DC;
+    --ink:#1F1D1A;
+    --ink-2:#55514A;
+    --line:#E2DDD1;
+    --line-2:#D8D2C4;
+    --wa:#1FA855;
+    --shadow:0 1px 2px rgba(31,29,26,.04),0 10px 30px -18px rgba(31,29,26,.25);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Inter',system-ui,sans-serif;
+    color:var(--ink);background:var(--paper);
+    line-height:1.65;-webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.serif{font-family:'Newsreader',Georgia,serif;font-weight:500;line-height:1.18;letter-spacing:-.01em}
+  a{color:inherit;text-decoration:none}
+  em{font-style:italic;color:var(--clay)}
+  .wrap{width:min(1080px,90%);margin-inline:auto}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.76rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--clay);
+  }
+  .eyebrow::before{content:"";width:22px;height:1px;background:var(--clay);display:inline-block}
+
+  /* BUTTONS */
+  .btn{
+    display:inline-flex;align-items:center;gap:.6rem;
+    font-family:'Inter';font-weight:600;font-size:1rem;
+    padding:.85rem 1.6rem;border-radius:10px;cursor:pointer;border:1px solid transparent;
+    transition:transform .15s ease,background .15s ease,box-shadow .15s ease;
+  }
+  .btn:hover{transform:translateY(-1px)}
+  .btn-clay{background:var(--clay);color:#fff;box-shadow:var(--shadow)}
+  .btn-clay:hover{background:#b35639}
+  .btn-line{background:transparent;border-color:var(--line-2);color:var(--ink)}
+  .btn-line:hover{background:var(--paper-2);border-color:var(--ink-2)}
+  .wa-ico{width:1.15em;height:1.15em;fill:currentColor;flex:none}
+
+  /* NAV */
+  header.nav{position:sticky;top:0;z-index:50;background:rgba(240,238,230,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;padding:1rem 0}
+  .brand{font-family:'Newsreader';font-weight:600;font-size:1.35rem;display:flex;align-items:center;gap:.6rem}
+  .brand .mark{width:30px;height:30px;border-radius:50%;background:var(--clay);display:grid;place-items:center;color:#fff;font-size:1rem}
+  .nav-links{display:flex;gap:2rem;font-size:.96rem;color:var(--ink-2)}
+  .nav-links a:hover{color:var(--ink)}
+  .nav .btn{padding:.6rem 1.15rem;font-size:.92rem}
+  @media(max-width:840px){.nav-links{display:none}}
+
+  /* HERO */
+  .hero{padding:5rem 0 4rem;position:relative;overflow:hidden}
+  .hgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:3.5rem;align-items:center}
+  .hero-visual{position:relative}
+  .hero-imgwrap{position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+  .hero-img{width:100%;display:block;aspect-ratio:1/1;object-fit:cover}
+  .hero-frame{position:absolute;inset:16px -16px -16px 16px;border:1.5px solid var(--clay);border-radius:20px;z-index:-1}
+  .hero-badge{position:absolute;left:14px;bottom:14px;display:flex;align-items:center;gap:.65rem;background:rgba(251,250,246,.94);backdrop-filter:blur(6px);border:1px solid var(--line);border-radius:14px;padding:.55rem .8rem;box-shadow:var(--shadow)}
+  .hero-badge .hb-ico{width:38px;height:38px;border-radius:9px;background:var(--clay);color:#fff;display:grid;place-items:center;font-family:'Newsreader';font-weight:600;font-size:1rem;flex:none}
+  .hero-badge b{font-family:'Newsreader';font-size:1.05rem;font-weight:600;display:block;line-height:1.1}
+  .hero-badge em{font-size:.8rem;color:var(--ink-2);font-style:normal}
+  @media(max-width:840px){.hgrid{grid-template-columns:1fr;gap:2.5rem}.hero-frame{display:none}}
+  .hero h1{font-size:clamp(2.2rem,4.6vw,3.6rem);font-weight:500;margin:1.3rem 0;max-width:16ch}
+  .hero h1 em{font-style:italic}
+  .hero p.lead{font-size:1.22rem;color:var(--ink-2);max-width:46ch}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2rem}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2.4rem;padding-top:1.8rem;border-top:1px solid var(--line)}
+  .hero-meta div{font-size:.92rem;color:var(--ink-2)}
+  .hero-meta b{display:block;font-family:'Newsreader';font-size:1.5rem;color:var(--ink);font-weight:600}
+
+  /* SECTION */
+  section.block{padding:5rem 0}
+  .head{max-width:60ch;margin-bottom:3rem}
+  .head.center{margin-inline:auto;text-align:center}
+  .head h2{font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:500;margin:.9rem 0}
+  .head p{color:var(--ink-2);font-size:1.1rem}
+
+  /* INTRO NOTE (design thinking note) */
+  .note-band{background:var(--clay-wash);border-block:1px solid var(--line)}
+  .note-inner{padding:2.2rem 0;display:grid;grid-template-columns:auto 1fr;gap:1.4rem;align-items:center}
+  .note-inner .q{font-family:'Newsreader';font-size:2.6rem;color:var(--clay);line-height:1}
+  .note-inner p{color:var(--ink);font-size:1.08rem;max-width:80ch}
+  .note-inner p strong{font-weight:600}
+  @media(max-width:840px){.note-inner{grid-template-columns:1fr}}
+
+  /* BLOOM */
+  .bloom-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
+  .bloom-steps{display:flex;flex-direction:column}
+  .bstep{display:grid;grid-template-columns:auto 1fr;gap:1.1rem;padding:1.1rem 0;border-bottom:1px solid var(--line)}
+  .bstep:last-child{border-bottom:none}
+  .bstep .lvl{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;font-family:'Newsreader';font-weight:600;font-size:1.1rem;color:#fff;flex:none}
+  .bstep h3{font-size:1.18rem;font-weight:600;margin-bottom:.1rem}
+  .bstep p{font-size:.96rem;color:var(--ink-2)}
+  .bstep .verbs{font-size:.82rem;color:var(--clay);font-weight:600;letter-spacing:.02em;margin-top:.2rem}
+  .bloom-aside{position:sticky;top:90px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:2rem;box-shadow:var(--shadow)}
+  .bloom-aside h3{font-size:1.3rem;margin-bottom:.7rem;font-weight:600}
+  .bloom-aside p{color:var(--ink-2);font-size:1rem;margin-bottom:1.2rem}
+  .pyramid{display:flex;flex-direction:column;gap:6px;align-items:center}
+  .pyramid div{color:#fff;font-size:.82rem;font-weight:600;text-align:center;padding:.4rem;border-radius:6px}
+  @media(max-width:840px){.bloom-grid{grid-template-columns:1fr}.bloom-aside{position:static}}
+
+  /* COURSES */
+  .courses{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;align-items:stretch}
+  .course{position:relative;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:2rem 1.7rem;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+  .course:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--line-2)}
+  .course.featured{border-color:var(--clay);box-shadow:var(--shadow)}
+  .ribbon{position:absolute;top:-12px;left:1.7rem;background:var(--clay);color:#fff;font-size:.72rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:.3rem .8rem;border-radius:7px}
+  .course .bloom-tag{font-size:.78rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--clay)}
+  .course h3{font-size:1.55rem;font-weight:600;margin:.5rem 0 .1rem}
+  .hours{display:flex;align-items:baseline;gap:.4rem;margin:.5rem 0 1.2rem;padding-bottom:1.2rem;border-bottom:1px solid var(--line)}
+  .hours b{font-family:'Newsreader';font-size:2.6rem;font-weight:600;line-height:1}
+  .hours span{color:var(--ink-2)}
+  .course ul{list-style:none;display:grid;gap:.7rem;margin-bottom:1.6rem;flex:1}
+  .course li{display:flex;gap:.6rem;font-size:.95rem;color:var(--ink-2)}
+  .course li::before{content:"—";color:var(--clay);flex:none}
+  .course .btn{width:100%;justify-content:center;margin-top:auto}
+
+  /* FORMATS + AUDIENCE shared 2/3 col */
+  .duo{display:grid;grid-template-columns:1fr 1fr;gap:1.3rem}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1.9rem;display:flex;gap:1.2rem;align-items:flex-start}
+  .panel .pico{width:48px;height:48px;border-radius:12px;background:var(--clay-wash);display:grid;place-items:center;font-size:1.4rem;flex:none}
+  .panel h3{font-size:1.25rem;font-weight:600;margin-bottom:.3rem}
+  .panel p{color:var(--ink-2);font-size:.96rem}
+  .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+  .lvlcard{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1.9rem;text-align:center}
+  .lvlcard .emo{font-size:2.2rem}
+  .lvlcard h3{font-size:1.2rem;font-weight:600;margin:.5rem 0 .3rem}
+  .lvlcard p{color:var(--ink-2);font-size:.93rem}
+  @media(max-width:840px){.courses,.duo,.trio{grid-template-columns:1fr}}
+
+  /* INSTRUCTOR */
+  .inst{display:grid;grid-template-columns:.75fr 1.25fr;gap:2.6rem;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:2.6rem;box-shadow:var(--shadow)}
+  .inst-photo{aspect-ratio:1;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+  .inst-photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .inst h2{font-size:2rem;font-weight:600;margin:.5rem 0 .1rem}
+  .inst .role{color:var(--clay);font-weight:600;margin-bottom:1rem;font-size:.98rem}
+  .inst p{color:var(--ink-2);margin-bottom:1.3rem}
+  .creds{display:flex;flex-wrap:wrap;gap:.6rem}
+  .cred{font-size:.85rem;font-weight:500;background:var(--paper);border:1px solid var(--line);padding:.45rem .9rem;border-radius:999px;color:var(--ink);transition:border-color .15s ease,color .15s ease}
+  a.cred:hover{border-color:var(--clay);color:var(--clay)}
+  @media(max-width:840px){.inst{grid-template-columns:1fr;padding:1.8rem}.inst-photo{max-width:210px}}
+
+  /* FINAL CTA */
+  .final{background:var(--ink);color:var(--paper);border-radius:24px;padding:3.6rem;text-align:center;position:relative;overflow:hidden}
+  .final h2{font-size:clamp(1.9rem,3.6vw,2.8rem);font-weight:500;color:#fff}
+  .final h2 em{color:var(--clay-soft)}
+  .final p{color:#cfc9bd;font-size:1.12rem;max-width:48ch;margin:1rem auto 2rem}
+  .final .btn-clay{background:var(--clay)}
+  .final .note{margin-top:1.1rem;font-size:.92rem;color:#a89f90}
+
+  /* FOOTER */
+  footer{padding:2.6rem 0;border-top:1px solid var(--line);color:var(--ink-2);font-size:.92rem}
+  .foot-inner{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;align-items:center}
+  .foot-inner a{color:var(--clay);font-weight:500}
+
+  /* FLOATING WA */
+  .wa-float{position:fixed;right:22px;bottom:22px;z-index:60;background:var(--wa);color:#fff;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;box-shadow:0 12px 26px -8px rgba(31,168,85,.6);transition:transform .15s ease}
+  .wa-float:hover{transform:scale(1.07)}
+</style>
+
+<!-- Datos estructurados (SEO / GEO para buscadores y motores de IA) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://jazielcarballo.com/#jaziel",
+      "name": "Jaziel Carballo",
+      "jobTitle": "Especialista en IA aplicada a la educación",
+      "description": "Doctorando en CentroGeo, Educador certificado por Google Education para Gemini y exbecario de Teaching With Purpose (Harvard). Imparte cursos de IA Generativa para docentes.",
+      "image": "https://jazielcarballo.com/cuadrada.jpg",
+      "url": "https://jazielcarballo.com/",
+      "sameAs": ["https://linktr.ee/jazielcarballo"],
+      "alumniOf": ["Tecnológico Nacional de México", "Universidad Autónoma de Yucatán", "Harvard Business Publishing"],
+      "worksFor": { "@type": "CollegeOrUniversity", "name": "Universidad Anáhuac Mayab" },
+      "knowsAbout": ["Inteligencia Artificial Generativa", "Educación", "Taxonomía de Bloom", "Capacitación docente"]
+    },
+    {
+      "@type": "Service",
+      "name": "Cursos de IA Generativa para Docentes",
+      "serviceType": "Capacitación docente en Inteligencia Artificial Generativa",
+      "provider": { "@id": "https://jazielcarballo.com/#jaziel" },
+      "areaServed": { "@type": "Country", "name": "México" },
+      "audience": { "@type": "EducationalAudience", "educationalRole": "teacher" },
+      "availableChannel": [
+        { "@type": "ServiceChannel", "name": "Presencial" },
+        { "@type": "ServiceChannel", "name": "En línea" }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Cursos de IA Generativa para Docentes",
+        "itemListElement": [
+          {
+            "@type": "Course",
+            "name": "Curso Básico de IA Generativa para Docentes",
+            "description": "Fundamentos de la IA generativa para educación, primeros pasos con ChatGPT, Gemini y Claude, y uso ético en el aula. 3 horas.",
+            "provider": { "@id": "https://jazielcarballo.com/#jaziel" },
+            "timeRequired": "PT3H",
+            "hasCourseInstance": [{ "@type": "CourseInstance", "courseMode": ["onsite", "online"], "courseWorkload": "PT3H" }]
+          },
+          {
+            "@type": "Course",
+            "name": "Curso Intermedio de IA Generativa para Docentes",
+            "description": "Diseño de actividades y evaluaciones con IA, generación de imágenes, audio y video educativo, rúbricas y retroalimentación. 6 horas.",
+            "provider": { "@id": "https://jazielcarballo.com/#jaziel" },
+            "timeRequired": "PT6H",
+            "hasCourseInstance": [{ "@type": "CourseInstance", "courseMode": ["onsite", "online"], "courseWorkload": "PT6H" }]
+          },
+          {
+            "@type": "Course",
+            "name": "Curso Avanzado de IA Generativa para Docentes",
+            "description": "Agentes y flujos de trabajo con IA, proyectos interdisciplinarios, innovación educativa e integración institucional. 9 horas.",
+            "provider": { "@id": "https://jazielcarballo.com/#jaziel" },
+            "timeRequired": "PT9H",
+            "hasCourseInstance": [{ "@type": "CourseInstance", "courseMode": ["onsite", "online"], "courseWorkload": "PT9H" }]
+          }
+        ]
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top"><span class="mark">✦</span> Jaziel Carballo</a>
+    <nav class="nav-links">
+      <a href="#metodo">Metodología</a>
+      <a href="#cursos">Cursos</a>
+      <a href="#formatos">Modalidades</a>
+      <a href="#instructor">Instructor</a>
+    </nav>
+    <a class="btn btn-clay" href="https://wa.me/529991588558?text=Hola%20Jaziel,%20me%20interesa%20agendar%20un%20curso%20de%20IA%20Generativa%20para%20docentes%20de%20mi%20escuela." target="_blank" rel="noopener">
+      <svg class="wa-ico" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 .4C7.4.4.5 7.3.5 15.9c0 2.8.7 5.4 2 7.8L.4 31.6l8.1-2.1c2.3 1.3 4.9 1.9 7.5 1.9 8.6 0 15.5-6.9 15.5-15.5S24.6.4 16 .4zm0 28.3c-2.4 0-4.7-.6-6.7-1.8l-.5-.3-4.8 1.3 1.3-4.7-.3-.5a12.6 12.6 0 01-1.9-6.6C2.9 9 8.8 3.1 16 3.1S29.1 9 29.1 16.1 23.2 28.7 16 28.7zm7.1-9.4c-.4-.2-2.3-1.1-2.6-1.3-.4-.1-.6-.2-.9.2-.3.4-1 1.3-1.2 1.5-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3.1-1.9-1.1-1-1.9-2.3-2.1-2.6-.2-.4 0-.6.2-.8.2-.2.4-.4.5-.7.2-.2.2-.4.4-.6.1-.3 0-.5 0-.7-.1-.2-.9-2.1-1.2-2.9-.3-.8-.6-.6-.9-.7h-.7c-.2 0-.6.1-.9.5-.3.4-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.5 3.8 6 5.3.8.4 1.5.6 2 .8.8.3 1.6.2 2.2.1.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.5.2-1.7-.1-.1-.3-.2-.7-.4z"/></svg> Cotizar
+    </a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap hgrid">
+   <div>
+    <span class="eyebrow">IA Generativa para docentes</span>
+    <h1>Aprender IA, paso a paso, hasta <em>crear</em> con ella.</h1>
+    <p class="lead">Cursos para escuelas de nivel básico, medio superior y superior, estructurados con la Taxonomía de Bloom: del primer contacto hasta diseñar recursos propios.</p>
+    <div class="hero-cta">
+      <a class="btn btn-clay" href="https://wa.me/529991588558?text=Hola%20Jaziel,%20quiero%20informaci%C3%B3n%20de%20los%20cursos%20de%20IA%20Generativa%20para%20docentes." target="_blank" rel="noopener">
+        <svg class="wa-ico" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 .4C7.4.4.5 7.3.5 15.9c0 2.8.7 5.4 2 7.8L.4 31.6l8.1-2.1c2.3 1.3 4.9 1.9 7.5 1.9 8.6 0 15.5-6.9 15.5-15.5S24.6.4 16 .4zm0 28.3c-2.4 0-4.7-.6-6.7-1.8l-.5-.3-4.8 1.3 1.3-4.7-.3-.5a12.6 12.6 0 01-1.9-6.6C2.9 9 8.8 3.1 16 3.1S29.1 9 29.1 16.1 23.2 28.7 16 28.7zm7.1-9.4c-.4-.2-2.3-1.1-2.6-1.3-.4-.1-.6-.2-.9.2-.3.4-1 1.3-1.2 1.5-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3.1-1.9-1.1-1-1.9-2.3-2.1-2.6-.2-.4 0-.6.2-.8.2-.2.4-.4.5-.7.2-.2.2-.4.4-.6.1-.3 0-.5 0-.7-.1-.2-.9-2.1-1.2-2.9-.3-.8-.6-.6-.9-.7h-.7c-.2 0-.6.1-.9.5-.3.4-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.5 3.8 6 5.3.8.4 1.5.6 2 .8.8.3 1.6.2 2.2.1.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.5.2-1.7-.1-.1-.3-.2-.7-.4z"/></svg> Agenda una cotización
+      </a>
+      <a class="btn btn-line" href="#cursos">Ver los tres cursos</a>
+    </div>
+    <div class="hero-meta">
+      <div><b>3 · 6 · 9</b> horas según nivel</div>
+      <div><b>Presencial</b> o en línea</div>
+      <div><b>Básica → Superior</b> todos los niveles</div>
+    </div>
+   </div>
+   <div class="hero-visual">
+     <div class="hero-imgwrap">
+       <img class="hero-img" src="hero2.png" alt="Docentes en un curso de IA Generativa para docentes" />
+       <div class="hero-badge">
+         <span class="hb-ico">✦</span>
+         <span><b>Jaziel Carballo</b><em>Especialista en IA educativa</em></span>
+       </div>
+     </div>
+     <div class="hero-frame"></div>
+   </div>
+  </div>
+</section>
+
+<!-- DESIGN THINKING NOTE -->
+<div class="note-band">
+  <div class="wrap note-inner">
+    <div class="q">“”</div>
+    <p>Esta página también se diseñó pensando en ti: aplicamos <strong>Design Thinking</strong> —empatizar con los retos de tu plantel, definir lo esencial, idear, prototipar y evaluar— para que en segundos entiendas <strong>qué curso necesitan tus docentes y cómo dará resultados</strong>. La misma mentalidad que ponemos en cada taller.</p>
+  </div>
+</div>
+
+<!-- BLOOM METHOD -->
+<section class="block" id="metodo">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Nuestra metodología</span>
+      <h2>La Taxonomía de Bloom como ruta de aprendizaje</h2>
+      <p>No basta con “ver” herramientas de IA. Acompañamos a cada docente por los seis niveles cognitivos de Bloom, de modo que el conocimiento se construya en orden y termine en lo más valioso: <em>crear</em>.</p>
+    </div>
+    <div class="bloom-grid">
+      <div class="bloom-steps">
+        <div class="bstep"><div class="lvl" style="background:#8FA66E">1</div><div><h3>Recordar</h3><p>Conocer qué es la IA generativa y las principales herramientas.</p><div class="verbs">Identificar · Reconocer · Nombrar</div></div></div>
+        <div class="bstep"><div class="lvl" style="background:#6FA68E">2</div><div><h3>Comprender</h3><p>Entender cómo “piensa” un modelo y para qué sirve en clase.</p><div class="verbs">Explicar · Ejemplificar · Resumir</div></div></div>
+        <div class="bstep"><div class="lvl" style="background:#5C9FB0">3</div><div><h3>Aplicar</h3><p>Usar prompts y herramientas para planear y producir material.</p><div class="verbs">Implementar · Ejecutar · Usar</div></div></div>
+        <div class="bstep"><div class="lvl" style="background:#6C86C0">4</div><div><h3>Analizar</h3><p>Comparar resultados, detectar sesgos y verificar la información.</p><div class="verbs">Diferenciar · Contrastar · Examinar</div></div></div>
+        <div class="bstep"><div class="lvl" style="background:#9A77C2">5</div><div><h3>Evaluar</h3><p>Juzgar la calidad, la ética y la pertinencia pedagógica del uso.</p><div class="verbs">Justificar · Criticar · Valorar</div></div></div>
+        <div class="bstep"><div class="lvl" style="background:#C7613F">6</div><div><h3>Crear</h3><p>Diseñar recursos, secuencias y proyectos propios potenciados con IA.</p><div class="verbs">Diseñar · Construir · Producir</div></div></div>
+      </div>
+      <aside class="bloom-aside">
+        <h3>De recordar a crear</h3>
+        <p>Cada curso cubre un tramo de la pirámide. A mayor nivel, mayor autonomía del docente con la IA.</p>
+        <div class="pyramid">
+          <div style="background:#C7613F;width:55%">Crear</div>
+          <div style="background:#9A77C2;width:64%">Evaluar</div>
+          <div style="background:#6C86C0;width:73%">Analizar</div>
+          <div style="background:#5C9FB0;width:82%">Aplicar</div>
+          <div style="background:#6FA68E;width:91%">Comprender</div>
+          <div style="background:#8FA66E;width:100%">Recordar</div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- COURSES -->
+<section class="block" id="cursos" style="padding-top:0">
+  <div class="wrap">
+    <div class="head center">
+      <span class="eyebrow" style="justify-content:center">Programas</span>
+      <h2>Tres cursos, una progresión cognitiva</h2>
+      <p>Elige el nivel según la experiencia de tu plantel. Todos en modalidad presencial o en línea.</p>
+    </div>
+    <div class="courses">
+
+      <article class="course">
+        <span class="bloom-tag">Recordar · Comprender</span>
+        <h3>Curso Básico</h3>
+        <div class="hours"><b>3</b><span>horas</span></div>
+        <ul>
+          <li>Fundamentos de la IA generativa para educación</li>
+          <li>Primeros pasos con ChatGPT, Gemini y Claude</li>
+          <li>Prompts efectivos para planear clases</li>
+          <li>Creación de material didáctico básico</li>
+          <li>Buenas prácticas y uso ético en el aula</li>
+        </ul>
+        <a class="btn btn-line" href="https://wa.me/529991588558?text=Hola%20Jaziel,%20me%20interesa%20el%20Curso%20B%C3%A1sico%20(3%20horas)%20de%20IA%20Generativa%20para%20docentes." target="_blank" rel="noopener">
+          <svg class="wa-ico" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 .4C7.4.4.5 7.3.5 15.9c0 2.8.7 5.4 2 7.8L.4 31.6l8.1-2.1c2.3 1.3 4.9 1.9 7.5 1.9 8.6 0 15.5-6.9 15.5-15.5S24.6.4 16 .4zm0 28.3c-2.4 0-4.7-.6-6.7-1.8l-.5-.3-4.8 1.3 1.3-4.7-.3-.5a12.6 12.6 0 01-1.9-6.6C2.9 9 8.8 3.1 16 3.1S29.1 9 29.1 16.1 23.2 28.7 16 28.7zm7.1-9.4c-.4-.2-2.3-1.1-2.6-1.3-.4-.1-.6-.2-.9.2-.3.4-1 1.3-1.2 1.5-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3.1-1.9-1.1-1-1.9-2.3-2.1-2.6-.2-.4 0-.6.2-.8.2-.2.4-.4.5-.7.2-.2.2-.4.4-.6.1-.3 0-.5 0-.7-.1-.2-.9-2.1-1.2-2.9-.3-.8-.6-.6-.9-.7h-.7c-.2 0-.6.1-.9.5-.3.4-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.5 3.8 6 5.3.8.4 1.5.6 2 .8.8.3 1.6.2 2.2.1.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.5.2-1.7-.1-.1-.3-.2-.7-.4z"/></svg> Cotizar el básico
+        </a>
+      </article>
+
+      <article class="course featured">
+        <span class="ribbon">El más solicitado</span>
+        <span class="bloom-tag">Aplicar · Analizar</span>
+        <h3>Curso Intermedio</h3>
+        <div class="hours"><b>6</b><span>horas</span></div>
+        <ul>
+          <li>Todo lo del nivel básico, ampliado</li>
+          <li>Diseño de actividades y evaluaciones con IA</li>
+          <li>Generación de imágenes, audio y video educativo</li>
+          <li>Rúbricas, exámenes y retroalimentación automatizada</li>
+          <li>Análisis crítico de resultados y detección de sesgos</li>
+        </ul>
+        <a class="btn btn-clay" href="https://wa.me/529991588558?text=Hola%20Jaziel,%20me%20interesa%20el%20Curso%20Intermedio%20(6%20horas)%20de%20IA%20Generativa%20para%20docentes." target="_blank" rel="noopener">
+          <svg class="wa-ico" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 .4C7.4.4.5 7.3.5 15.9c0 2.8.7 5.4 2 7.8L.4 31.6l8.1-2.1c2.3 1.3 4.9 1.9 7.5 1.9 8.6 0 15.5-6.9 15.5-15.5S24.6.4 16 .4zm0 28.3c-2.4 0-4.7-.6-6.7-1.8l-.5-.3-4.8 1.3 1.3-4.7-.3-.5a12.6 12.6 0 01-1.9-6.6C2.9 9 8.8 3.1 16 3.1S29.1 9 29.1 16.1 23.2 28.7 16 28.7zm7.1-9.4c-.4-.2-2.3-1.1-2.6-1.3-.4-.1-.6-.2-.9.2-.3.4-1 1.3-1.2 1.5-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3.1-1.9-1.1-1-1.9-2.3-2.1-2.6-.2-.4 0-.6.2-.8.2-.2.4-.4.5-.7.2-.2.2-.4.4-.6.1-.3 0-.5 0-.7-.1-.2-.9-2.1-1.2-2.9-.3-.8-.6-.6-.9-.7h-.7c-.2 0-.6.1-.9.5-.3.4-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.5 3.8 6 5.3.8.4 1.5.6 2 .8.8.3 1.6.2 2.2.1.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.5.2-1.7-.1-.1-.3-.2-.7-.4z"/></svg> Cotizar el intermedio
+        </a>
+      </article>
+
+      <article class="course">
+        <span class="bloom-tag">Evaluar · Crear</span>
+        <h3>Curso Avanzado</h3>
+        <div class="hours"><b>9</b><span>horas</span></div>
+        <ul>
+          <li>Todo lo de los niveles anteriores, a profundidad</li>
+          <li>Agentes y flujos de trabajo con IA</li>
+          <li>Proyectos interdisciplinarios e innovación educativa</li>
+          <li>Evaluación ética e integración institucional</li>
+          <li>Prototipo final listo para implementar en tu escuela</li>
+        </ul>
+        <a class="btn btn-line" href="https://wa.me/529991588558?text=Hola%20Jaziel,%20me%20interesa%20el%20Curso%20Avanzado%20(9%20horas)%20de%20IA%20Generativa%20para%20docentes." target="_blank" rel="noopener">
+          <svg class="wa-ico" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 .4C7.4.4.5 7.3.5 15.9c0 2.8.7 5.4 2 7.8L.4 31.6l8.1-2.1c2.3 1.3 4.9 1.9 7.5 1.9 8.6 0 15.5-6.9 15.5-15.5S24.6.4 16 .4zm0 28.3c-2.4 0-4.7-.6-6.7-1.8l-.5-.3-4.8 1.3 1.3-4.7-.3-.5a12.6 12.6 0 01-1.9-6.6C2.9 9 8.8 3.1 16 3.1S29.1 9 29.1 16.1 23.2 28.7 16 28.7zm7.1-9.4c-.4-.2-2.3-1.1-2.6-1.3-.4-.1-.6-.2-.9.2-.3.4-1 1.3-1.2 1.5-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3.1-1.9-1.1-1-1.9-2.3-2.1-2.6-.2-.4 0-.6.2-.8.2-.2.4-.4.5-.7.2-.2.2-.4.4-.6.1-.3 0-.5 0-.7-.1-.2-.9-2.1-1.2-2.9-.3-.8-.6-.6-.9-.7h-.7c-.2 0-.6.1-.9.5-.3.4-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.5 3.8 6 5.3.8.4 1.5.6 2 .8.8.3 1.6.2 2.2.1.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.5.2-1.7-.1-.1-.3-.2-.7-.4z"/></svg> Cotizar el avanzado
+        </a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- FORMATS -->
+<section class="block" id="formatos" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Modalidades</span>
+      <h2>Tú eliges cómo capacitar a tu equipo</h2>
+    </div>
+    <div class="duo">
+      <div class="panel">
+        <div class="pico">🏫</div>
+        <div><h3>Presencial</h3><p>Llevamos el taller a tu escuela o sede. Ideal para la colaboración entre docentes y un acompañamiento cercano y práctico.</p></div>
+      </div>
+      <div class="panel">
+        <div class="pico">💻</div>
+        <div><h3>En línea</h3><p>Sesiones en vivo por videollamada, con dinámicas interactivas y materiales digitales. Perfecto para docentes en distintas sedes.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AUDIENCE -->
+<section class="block" id="niveles" style="padding-top:0">
+  <div class="wrap">
+    <div class="head center">
+      <span class="eyebrow" style="justify-content:center">Para tu institución</span>
+      <h2>Adaptado a cada nivel educativo</h2>
+      <p>Ajustamos lenguaje, ejemplos y casos de uso al contexto de tus estudiantes.</p>
+    </div>
+    <div class="trio">
+      <div class="lvlcard"><div class="emo">🎒</div><h3>Educación Básica</h3><p>Preescolar, primaria y secundaria. IA para recursos lúdicos, inclusivos y seguros.</p></div>
+      <div class="lvlcard"><div class="emo">📐</div><h3>Media Superior</h3><p>Bachillerato y preparatoria. Pensamiento crítico, proyectos y evaluación con IA.</p></div>
+      <div class="lvlcard"><div class="emo">🎓</div><h3>Educación Superior</h3><p>Universidades y posgrados. Innovación docente, investigación y uso ético avanzado.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- INSTRUCTOR -->
+<section class="block" id="instructor" style="padding-top:0">
+  <div class="wrap">
+    <div class="inst">
+      <div class="inst-photo"><img src="cuadrada.jpg" alt="Jaziel Carballo" /></div>
+      <div>
+        <span class="eyebrow">Tu instructor</span>
+        <h2>Jaziel Carballo</h2>
+        <div class="role">Especialista en IA aplicada a la educación</div>
+        <p>Doctorando en el Laboratorio Nacional de Geointeligencia de CentroGeo, donde investiga el uso de la inteligencia artificial para la preservación del maya yucateco. Ingeniero en Sistemas y Maestro en Ingeniería por el Tecnológico Nacional de México, con especialidad en Docencia por la UADY. Educador certificado por Google Education para Gemini y exbecario del programa <em>Teaching With Purpose</em> de Harvard Business Publishing. En 2026 fue aceptado en la <strong>Lisbon Machine Learning School (LxMLS)</strong>, en Lisboa, Portugal —una escuela de élite de la prestigiosa red europea <strong>ELLIS</strong> dedicada al aprendizaje automático profundo—, lo que respalda su dominio técnico de la IA en la frontera de la investigación. Con más de 10 años de experiencia, hoy es docente en la Universidad Anáhuac Mayab y se dedica a impartir cursos sobre el uso estratégico de la IA.</p>
+        <div class="creds">
+          <a class="cred" href="https://edu.google.accredible.com/0245d8bb-5d18-40ee-b50b-bb08188b970b#acc.5cCAEm28" target="_blank" rel="noopener">🎓 Educador certificado por Google Education para Gemini ↗</a>
+          <span class="cred">🇵🇹 LxMLS 2026 · Red ELLIS, Lisboa</span>
+          <a class="cred" href="https://certificate.hbsp.harvard.edu/verify/dac9350a28020" target="_blank" rel="noopener">🏛️ Teaching With Purpose · Harvard ↗</a>
+          <span class="cred">🔬 Doctorando CentroGeo</span>
+          <span class="cred">🏫 Docente Anáhuac Mayab</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="block" id="contacto" style="padding-top:0">
+  <div class="wrap">
+    <div class="final">
+      <h2>Lleva la IA generativa a tus aulas, <em>del recordar al crear</em></h2>
+      <p>Cuéntanos el nivel y la cantidad de docentes de tu escuela y te enviamos una propuesta a la medida.</p>
+      <a class="btn btn-clay" href="https://wa.me/529991588558?text=Hola%20Jaziel,%20quiero%20una%20propuesta%20de%20cursos%20de%20IA%20Generativa%20para%20los%20docentes%20de%20mi%20escuela." target="_blank" rel="noopener">
+        <svg class="wa-ico" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 .4C7.4.4.5 7.3.5 15.9c0 2.8.7 5.4 2 7.8L.4 31.6l8.1-2.1c2.3 1.3 4.9 1.9 7.5 1.9 8.6 0 15.5-6.9 15.5-15.5S24.6.4 16 .4zm0 28.3c-2.4 0-4.7-.6-6.7-1.8l-.5-.3-4.8 1.3 1.3-4.7-.3-.5a12.6 12.6 0 01-1.9-6.6C2.9 9 8.8 3.1 16 3.1S29.1 9 29.1 16.1 23.2 28.7 16 28.7zm7.1-9.4c-.4-.2-2.3-1.1-2.6-1.3-.4-.1-.6-.2-.9.2-.3.4-1 1.3-1.2 1.5-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3.1-1.9-1.1-1-1.9-2.3-2.1-2.6-.2-.4 0-.6.2-.8.2-.2.4-.4.5-.7.2-.2.2-.4.4-.6.1-.3 0-.5 0-.7-.1-.2-.9-2.1-1.2-2.9-.3-.8-.6-.6-.9-.7h-.7c-.2 0-.6.1-.9.5-.3.4-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.5 3.8 6 5.3.8.4 1.5.6 2 .8.8.3 1.6.2 2.2.1.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.5.2-1.7-.1-.1-.3-.2-.7-.4z"/></svg> Escríbenos al WhatsApp 999 158 8558
+      </a>
+      <div class="note">Respuesta el mismo día · Cursos a medida para tu institución</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap foot-inner">
+    <div>© 2026 Jaziel Carballo · Cursos de IA Generativa para Docentes</div>
+    <div>
+      <a href="https://jazielcarballo.com/" target="_blank" rel="noopener">jazielcarballo.com</a> ·
+      <a href="https://linktr.ee/jazielcarballo" target="_blank" rel="noopener">Redes sociales</a>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a class="wa-float" href="https://wa.me/529991588558?text=Hola%20Jaziel,%20me%20interesa%20un%20curso%20de%20IA%20Generativa%20para%20docentes." target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg class="wa-ico" style="width:30px;height:30px" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 .4C7.4.4.5 7.3.5 15.9c0 2.8.7 5.4 2 7.8L.4 31.6l8.1-2.1c2.3 1.3 4.9 1.9 7.5 1.9 8.6 0 15.5-6.9 15.5-15.5S24.6.4 16 .4zm0 28.3c-2.4 0-4.7-.6-6.7-1.8l-.5-.3-4.8 1.3 1.3-4.7-.3-.5a12.6 12.6 0 01-1.9-6.6C2.9 9 8.8 3.1 16 3.1S29.1 9 29.1 16.1 23.2 28.7 16 28.7zm7.1-9.4c-.4-.2-2.3-1.1-2.6-1.3-.4-.1-.6-.2-.9.2-.3.4-1 1.3-1.2 1.5-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3.1-1.9-1.1-1-1.9-2.3-2.1-2.6-.2-.4 0-.6.2-.8.2-.2.4-.4.5-.7.2-.2.2-.4.4-.6.1-.3 0-.5 0-.7-.1-.2-.9-2.1-1.2-2.9-.3-.8-.6-.6-.9-.7h-.7c-.2 0-.6.1-.9.5-.3.4-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.5 3.8 6 5.3.8.4 1.5.6 2 .8.8.3 1.6.2 2.2.1.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.5.2-1.7-.1-.1-.3-.2-.7-.4z"/></svg>
+</a>
+
+</body>
+</html>
