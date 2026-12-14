@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cumple tu propósito 2027: domina Gemini y Claude en 3 horas | Jaziel Carballo</title>
+<meta name="description" content="Curso en vivo de 3 horas por Google Meet. Aprende a usar Gemini y Claude en tu trabajo diario. Martes 22 de diciembre, 4:00 pm (CDMX). $499 MXN.">
+<link rel="canonical" href="https://jazielcarballo.com/cursos/">
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0B0B12">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="Cumple tu propósito 2027 antes de que empiece: Gemini y Claude en 3 horas">
+<meta property="og:description" content="Curso en vivo por Google Meet · Martes 22 de diciembre · 4:00 pm (CDMX) · $499 MXN.">
+<meta property="og:url" content="https://jazielcarballo.com/cursos/">
+<meta property="og:image" content="https://jazielcarballo.com/cursos/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --bg:#FAFAF8; --surface:#FFFFFF; --ink:#0B0B12; --ink-2:#555663; --ink-3:#8A8B96;
+    --line:#E9E9EE; --night:#0B0B12; --night-2:#16161F;
+    --blue:#3D6BFF; --violet:#8B5CF6; --orange:#FF7A3D; --gold:#F4C86A;
+    --grad:linear-gradient(100deg,var(--blue) 0%,var(--violet) 50%,var(--orange) 100%);
+    --r:18px; --shadow:0 1px 2px rgba(11,11,18,.04),0 18px 40px -24px rgba(11,11,18,.28);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,.display{font-family:'Bricolage Grotesque',Inter,sans-serif;letter-spacing:-.02em;line-height:1.08}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;letter-spacing:0}
+  .grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  a{color:inherit}
+  img{max-width:100%;display:block}
+  .wrap{width:min(1120px,90%);margin-inline:auto}
+  .eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.78rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2)}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--grad)}
+  :focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:6px}
+
+  /* Buttons */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;font:600 1rem/1 Inter,sans-serif;padding:1rem 1.5rem;border-radius:999px;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .15s ease,box-shadow .2s ease,background .2s ease}
+  .btn:hover{transform:translateY(-1px)}
+  .btn-dark{background:var(--ink);color:#fff;box-shadow:var(--shadow)}
+  .btn-dark:hover{box-shadow:0 14px 30px -12px rgba(61,107,255,.55)}
+  .btn-ghost{border-color:var(--line);background:var(--surface);color:var(--ink)}
+  .btn-ghost:hover{border-color:var(--ink-3)}
+  .btn-light{background:#fff;color:var(--ink)}
+  .btn svg{width:18px;height:18px}
+
+  /* Nav */
+  .nav{position:sticky;top:0;z-index:40;background:rgba(250,250,248,.8);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid transparent;transition:border-color .2s}
+  .nav.scrolled{border-bottom-color:var(--line)}
+  .nav__in{display:flex;align-items:center;gap:2rem;height:68px}
+  .brand{display:flex;align-items:center;gap:.6rem;font-family:'Bricolage Grotesque';font-weight:600;font-size:1.1rem;text-decoration:none;margin-right:auto}
+  .brand img{width:30px;height:30px;object-fit:contain}
+  .nav__links{display:flex;gap:1.8rem;font-size:.93rem;color:var(--ink-2)}
+  .nav__links a{text-decoration:none}
+  .nav__links a:hover{color:var(--ink)}
+  .nav .btn{padding:.7rem 1.15rem;font-size:.9rem}
+  @media(max-width:860px){.nav__links{display:none}}
+
+  /* Hero */
+  .hero{position:relative;padding:4.5rem 0 5rem;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:-30% -10% auto auto;width:640px;height:640px;border-radius:50%;background:radial-gradient(closest-side,rgba(139,92,246,.16),transparent);pointer-events:none}
+  .hero::after{content:"";position:absolute;left:-180px;bottom:-260px;width:560px;height:560px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,122,61,.12),transparent);pointer-events:none}
+  .hero__grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:4rem;align-items:center}
+  @media(max-width:920px){.hero__grid{grid-template-columns:1fr;gap:3rem}}
+  .year-chip{display:inline-flex;align-items:center;gap:.6rem;padding:.4rem .9rem .4rem .45rem;border:1px solid var(--line);background:var(--surface);border-radius:999px;font-size:.85rem;color:var(--ink-2);box-shadow:var(--shadow)}
+  .year-chip b{display:inline-flex;align-items:center;gap:.35rem;padding:.2rem .6rem;border-radius:999px;background:var(--ink);color:#fff;font-weight:600;font-size:.78rem}
+  .roll{display:inline-block;height:1.2em;line-height:1.2em;overflow:hidden;vertical-align:top}
+  .roll i{display:block;font-style:normal;height:1.2em;line-height:1.2em}
+  .roll span{display:block;animation:roll 3.2s cubic-bezier(.7,0,.2,1) 1s forwards}
+  @keyframes roll{to{transform:translateY(-1.2em)}}
+  .hero h1{font-size:clamp(2.6rem,5.6vw,4.6rem);font-weight:700;margin:1.4rem 0 1.3rem}
+  .hero h1 .serif{font-size:1.08em}
+  .hero p.lead{font-size:clamp(1.05rem,1.5vw,1.22rem);color:var(--ink-2);max-width:48ch}
+  .hero__cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2.1rem}
+  .meta{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:2.2rem}
+  .meta span{display:inline-flex;align-items:center;gap:.45rem;font-size:.88rem;color:var(--ink-2);padding:.45rem .8rem;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+  .meta svg{width:16px;height:16px;color:var(--ink-3)}
+
+  /* Resolutions card */
+  .resol{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:1.7rem;box-shadow:0 30px 60px -30px rgba(11,11,18,.35);transform:rotate(1.2deg)}
+  .resol__head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1.1rem}
+  .resol__head h2{font-size:1.45rem;font-weight:600}
+  .resol__head small{color:var(--ink-3);font-size:.8rem;white-space:nowrap;margin-left:1rem}
+  .resol ul{list-style:none}
+  .resol li{border-top:1px dashed var(--line)}
+  .resol label{display:flex;align-items:center;gap:.85rem;padding:.85rem .2rem;cursor:pointer;font-size:1rem;user-select:none}
+  .resol input{position:absolute;opacity:0;pointer-events:none}
+  .box{flex:none;width:22px;height:22px;border-radius:7px;border:1.5px solid #CFCFD8;display:grid;place-items:center;transition:all .2s}
+  .box svg{width:14px;height:14px;stroke:#fff;stroke-width:3;fill:none;stroke-dasharray:20;stroke-dashoffset:20;transition:stroke-dashoffset .3s .05s}
+  .txt{position:relative;color:var(--ink);transition:color .2s}
+  input:checked + .box{background:var(--ink);border-color:var(--ink)}
+  input:checked + .box svg{stroke-dashoffset:0}
+  input:checked ~ .txt{color:var(--ink-3);text-decoration:line-through;text-decoration-color:var(--ink-3)}
+  input:focus-visible + .box{outline:2px solid var(--blue);outline-offset:2px}
+  .resol li.star{border-top:1px solid transparent;margin-top:.25rem}
+  .resol li.star label{background:linear-gradient(var(--surface),var(--surface)) padding-box,var(--grad) border-box;border:1.5px solid transparent;border-radius:14px;padding:.95rem .9rem;font-weight:600}
+  .resol li.star input:checked + .box{background:var(--grad);border-color:transparent}
+  .resol li.star input:checked ~ .txt{text-decoration:none;color:var(--ink)}
+  .tag{margin-left:auto;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:.25rem .55rem;border-radius:999px;background:#F1EEFF;color:var(--violet);white-space:nowrap}
+  .resol__foot{margin-top:1rem;font-size:.85rem;color:var(--ink-2)}
+  .resol__foot b{color:var(--ink)}
+  .sticker{position:absolute;right:-14px;top:-18px;background:var(--ink);color:#fff;font-family:'Bricolage Grotesque';font-weight:600;font-size:.85rem;padding:.55rem .85rem;border-radius:12px;transform:rotate(6deg);box-shadow:var(--shadow)}
+  .sticker span{color:var(--gold)}
+
+  /* Confetti */
+  .confetti{position:fixed;pointer-events:none;z-index:60;width:8px;height:12px;border-radius:2px;top:0;left:0;will-change:transform,opacity}
+
+  /* Countdown band */
+  .band{background:var(--night);color:#fff;position:relative;overflow:hidden}
+  .band::before{content:"";position:absolute;inset:0;background-image:radial-gradient(1.5px 1.5px at 12% 30%,rgba(255,255,255,.7),transparent),radial-gradient(1px 1px at 28% 70%,rgba(255,255,255,.5),transparent),radial-gradient(1.5px 1.5px at 46% 20%,rgba(244,200,106,.8),transparent),radial-gradient(1px 1px at 63% 80%,rgba(255,255,255,.6),transparent),radial-gradient(1.5px 1.5px at 78% 35%,rgba(255,255,255,.7),transparent),radial-gradient(1px 1px at 90% 65%,rgba(244,200,106,.7),transparent);opacity:.9}
+  .band__in{position:relative;display:grid;grid-template-columns:1fr auto;gap:2.5rem;align-items:center;padding:3rem 0}
+  @media(max-width:860px){.band__in{grid-template-columns:1fr}}
+  .band h2{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:600}
+  .band p{color:rgba(255,255,255,.65);margin-top:.5rem}
+  .count{display:flex;gap:.7rem}
+  .count div{min-width:84px;text-align:center;padding:.9rem .6rem;border-radius:16px;background:var(--night-2);border:1px solid rgba(255,255,255,.08)}
+  .count b{display:block;font-family:'Bricolage Grotesque';font-size:2.3rem;font-weight:600;line-height:1;font-variant-numeric:tabular-nums}
+  .count small{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.55)}
+  @media(max-width:480px){.count div{min-width:0;flex:1}.count b{font-size:1.8rem}}
+
+  /* Sections */
+  section.block{padding:6rem 0}
+  .head{max-width:640px;margin-bottom:3rem}
+  .head h2{font-size:clamp(2rem,4vw,3rem);font-weight:700;margin-top:.9rem}
+  .head p{color:var(--ink-2);font-size:1.1rem;margin-top:.9rem}
+
+  /* Why cards */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+  @media(max-width:860px){.cards{grid-template-columns:1fr}}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:1.7rem}
+  .ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:#F3F3F7;margin-bottom:1.1rem}
+  .ico svg{width:22px;height:22px;stroke:var(--ink);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .card h3{font-size:1.25rem;font-weight:600;margin-bottom:.4rem}
+  .card p{color:var(--ink-2);font-size:.97rem}
+
+  .learn .card{display:flex;gap:1rem;align-items:flex-start;padding:1.4rem}
+  .learn .ico{flex:none;margin:0}
+  .learn .card p{color:var(--ink);font-size:1rem;padding-top:.55rem}
+  .who{display:grid;grid-template-columns:1fr 1.1fr;gap:3rem;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:28px;padding:clamp(1.8rem,4vw,3rem)}
+  @media(max-width:860px){.who{grid-template-columns:1fr;gap:2rem}}
+  .who h2{font-size:clamp(1.9rem,3.6vw,2.6rem);font-weight:700;margin:.9rem 0}
+  .who p{color:var(--ink-2);font-size:1.08rem}
+  .facts{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+  .facts li{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;font-weight:600}
+  .facts li.wide{grid-column:1/-1}
+  .facts small{display:block;font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);margin-bottom:.15rem}
+
+  /* Agenda */
+  .agenda{display:grid;gap:1rem}
+  .hour{display:grid;grid-template-columns:120px 1fr;gap:2rem;padding:2rem;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);transition:border-color .2s,box-shadow .2s}
+  .hour:hover{border-color:#D7D7E0;box-shadow:var(--shadow)}
+  @media(max-width:700px){.hour{grid-template-columns:1fr;gap:.8rem;padding:1.5rem}}
+  .hour__n{font-family:'Bricolage Grotesque';font-size:3.2rem;font-weight:700;line-height:.9}
+  .hour__n small{display:block;font-family:Inter;font-size:.75rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);margin-top:.5rem}
+  .hour h3{font-size:1.4rem;font-weight:600;margin-bottom:.7rem}
+  .pills{display:flex;flex-wrap:wrap;gap:.45rem}
+  .pills span{font-size:.86rem;padding:.35rem .75rem;border-radius:999px;background:#F4F4F7;color:var(--ink-2)}
+
+  /* Duo */
+  .duo{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem}
+  @media(max-width:860px){.duo{grid-template-columns:1fr}}
+  .tool{position:relative;border-radius:22px;padding:2.2rem;background:var(--surface);border:1px solid var(--line);overflow:hidden}
+  .tool::before{content:"";position:absolute;inset:0 0 auto 0;height:4px}
+  .tool--g::before{background:linear-gradient(90deg,var(--blue),var(--violet))}
+  .tool--c::before{background:linear-gradient(90deg,var(--violet),var(--orange))}
+  .tool h3{font-size:2rem;font-weight:700}
+  .tool .by{color:var(--ink-3);font-size:.9rem;margin-bottom:1.3rem}
+  .checks{list-style:none;display:grid;gap:.65rem}
+  .checks li{display:flex;gap:.7rem;color:var(--ink-2)}
+  .checks svg{flex:none;width:20px;height:20px;margin-top:.15rem;stroke:var(--ink);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+  .duo__note{margin-top:1.2rem;text-align:center;color:var(--ink-2)}
+  .duo__note b{color:var(--ink)}
+
+  /* Instructor */
+  .bio{display:grid;grid-template-columns:.95fr 1.05fr;gap:3.5rem;align-items:center}
+  @media(max-width:860px){.bio{grid-template-columns:1fr;gap:2rem}}
+  .bio__img{border-radius:24px;overflow:hidden;aspect-ratio:4/3.4;border:1px solid var(--line)}
+  .bio__img img{width:100%;height:100%;object-fit:cover;object-position:62% 40%}
+  .bio h2{font-size:clamp(2rem,3.6vw,2.7rem);font-weight:700;margin:.9rem 0 1rem}
+  .bio p{color:var(--ink-2);margin-bottom:1rem}
+  .creds{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem}
+  .creds span{font-size:.85rem;padding:.45rem .8rem;border-radius:10px;border:1px solid var(--line);background:var(--surface)}
+
+  /* Pricing */
+  .price-wrap{background:var(--night);color:#fff;border-radius:32px;padding:clamp(2rem,5vw,4rem);display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;position:relative;overflow:hidden}
+  .price-wrap::before{content:"";position:absolute;right:-120px;top:-160px;width:460px;height:460px;border-radius:50%;background:radial-gradient(closest-side,rgba(139,92,246,.45),transparent)}
+  .price-wrap::after{content:"";position:absolute;left:30%;bottom:-220px;width:420px;height:420px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,122,61,.25),transparent)}
+  .price-wrap > *{position:relative;z-index:1}
+  @media(max-width:860px){.price-wrap{grid-template-columns:1fr;gap:2rem}}
+  .price-wrap .eyebrow{color:rgba(255,255,255,.6)}
+  .price-wrap h2{font-size:clamp(2rem,4vw,3rem);font-weight:700;margin:.9rem 0}
+  .price-wrap p.sub{color:rgba(255,255,255,.65)}
+  .ticket{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:24px;padding:2rem;backdrop-filter:blur(6px)}
+  .ticket__price{display:flex;align-items:baseline;gap:.5rem}
+  .ticket__price b{font-family:'Bricolage Grotesque';font-size:4rem;font-weight:700;line-height:1}
+  .ticket__price span{color:rgba(255,255,255,.6);font-weight:600}
+  .ticket .once{color:rgba(255,255,255,.55);font-size:.9rem;margin:.3rem 0 1.5rem}
+  .ticket .checks li{color:rgba(255,255,255,.85)}
+  .ticket .checks svg{stroke:var(--gold)}
+  .ticket .btn{width:100%;margin-top:1.7rem;padding:1.1rem}
+  .methods{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:1rem;justify-content:center}
+  .methods span{font-size:.75rem;padding:.25rem .6rem;border-radius:999px;border:1px solid rgba(255,255,255,.15);color:rgba(255,255,255,.7)}
+  .ticket .after{margin-top:1.1rem;font-size:.85rem;color:rgba(255,255,255,.6);text-align:center}
+  .steps{list-style:none;display:grid;gap:1rem;margin-top:2rem;counter-reset:s}
+  .steps li{display:flex;gap:1rem;align-items:flex-start;color:rgba(255,255,255,.8)}
+  .steps li::before{counter-increment:s;content:counter(s);flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:600;font-size:.85rem;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15)}
+
+  /* FAQ */
+  .faq{max-width:780px;margin-inline:auto}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.4rem 0;font-family:'Bricolage Grotesque';font-size:1.2rem;font-weight:600}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";flex:none;width:32px;height:32px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-family:Inter;font-weight:400;font-size:1.2rem;transition:transform .2s}
+  .faq details[open] summary::after{transform:rotate(45deg)}
+  .faq details p{color:var(--ink-2);padding:0 3rem 1.4rem 0}
+
+  /* Final CTA */
+  .final{text-align:center;padding:6rem 0 7rem}
+  .final h2{font-size:clamp(2.4rem,5.5vw,4.4rem);font-weight:700;max-width:16ch;margin:1rem auto 1.4rem}
+  .final p{color:var(--ink-2);font-size:1.1rem;margin-bottom:2rem}
+
+  footer{border-top:1px solid var(--line);padding:2rem 0;font-size:.88rem;color:var(--ink-3)}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
+  footer a{color:var(--ink-2)}
+
+  /* Mobile sticky CTA */
+  .mbar{position:fixed;left:0;right:0;bottom:0;z-index:45;display:none;align-items:center;gap:1rem;padding:.75rem 5%;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .25s}
+  .mbar.show{transform:none}
+  .mbar div{line-height:1.2;font-size:.85rem;color:var(--ink-2)}
+  .mbar b{display:block;color:var(--ink);font-size:1.05rem}
+  .mbar .btn{margin-left:auto;padding:.8rem 1.2rem;font-size:.92rem}
+  @media(max-width:700px){.mbar{display:flex}footer{padding-bottom:6rem}}
+
+  /* Reveal */
+  .reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media(prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .reveal{opacity:1;transform:none;transition:none}
+    .roll span{animation:none;transform:translateY(-1.2em)}
+    .btn,.box,.box svg{transition:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav__in">
+    <a class="brand" href="/"><img src="/icono.png" alt="">Jaziel Carballo</a>
+    <nav class="nav__links" aria-label="Secciones">
+      <a href="#aprender">Qué aprenderás</a>
+      <a href="#programa">Programa</a>
+      <a href="#herramientas">Gemini y Claude</a>
+      <a href="#instructor">Instructor</a>
+      <a href="#preguntas">Preguntas</a>
+    </nav>
+    <a class="btn btn-dark" href="#inscripcion">Inscríbete · $499</a>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div>
+        <span class="year-chip"><b>Propósito <span class="roll"><span><i>2026</i><i>2027</i></span></span></b> Curso en vivo · 3 horas</span>
+        <h1>Cumple tu propósito de <span class="grad-text">2027</span> <span class="serif">antes</span> de que empiece.</h1>
+        <p class="lead">Aprende a usar <strong>Gemini</strong> y <strong>Claude</strong> para redactar, investigar, analizar documentos y automatizar tareas repetitivas. Una sola tarde, en vivo, con práctica guiada.</p>
+        <div class="hero__cta">
+          <a class="btn btn-dark" href="#inscripcion">Quiero mi lugar · $499 MXN
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-ghost" href="#programa">Ver el programa</a>
+        </div>
+        <div class="meta">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Martes 22 de diciembre</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>4:00 a 7:00 pm (CDMX)</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3"/></svg>En vivo por Google Meet</span>
+        </div>
+      </div>
+
+      <div class="resol" aria-labelledby="resol-title">
+        <div class="sticker">✦ <span>Cumple 1</span> en 3 h</div>
+        <div class="resol__head">
+          <h2 id="resol-title">Mis propósitos 2027</h2>
+          <small>Marca el tuyo</small>
+        </div>
+        <ul>
+          <li><label><input type="checkbox"><span class="box"><svg viewBox="0 0 16 16"><path d="M3 8.5l3.2 3L13 4.5"/></svg></span><span class="txt">Hacer ejercicio</span></label></li>
+          <li><label><input type="checkbox"><span class="box"><svg viewBox="0 0 16 16"><path d="M3 8.5l3.2 3L13 4.5"/></svg></span><span class="txt">Leer 12 libros</span></label></li>
+          <li><label><input type="checkbox"><span class="box"><svg viewBox="0 0 16 16"><path d="M3 8.5l3.2 3L13 4.5"/></svg></span><span class="txt">Ahorrar más</span></label></li>
+          <li class="star"><label><input type="checkbox" id="ai-goal"><span class="box"><svg viewBox="0 0 16 16"><path d="M3 8.5l3.2 3L13 4.5"/></svg></span><span class="txt">Dominar la IA en mi trabajo</span><span class="tag">22 dic</span></label></li>
+        </ul>
+        <p class="resol__foot">Este lo cumples <b>antes del 1 de enero</b>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- COUNTDOWN -->
+  <section class="band" aria-label="Cuenta regresiva">
+    <div class="wrap band__in">
+      <div>
+        <h2 id="count-title">Empieza el año con ventaja, no con pendientes.</h2>
+        <p id="count-sub">Faltan para la sesión en vivo.</p>
+      </div>
+      <div class="count" id="count" aria-live="off">
+        <div><b id="cd-d">00</b><small>Días</small></div>
+        <div><b id="cd-h">00</b><small>Horas</small></div>
+        <div><b id="cd-m">00</b><small>Min</small></div>
+        <div><b id="cd-s">00</b><small>Seg</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEARN -->
+  <section class="block" id="aprender">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="eyebrow"><i class="dot"></i>¿Qué vas a aprender?</span>
+        <h2>Seis habilidades para empezar el año trabajando mejor.</h2>
+        <p>Cómo sacarle provecho a Gemini (Google) y a Claude (Anthropic), cuándo conviene usar cada uno y cómo combinarlos en flujos de trabajo reales: redactar, investigar, analizar documentos y automatizar tareas repetitivas.</p>
+      </div>
+      <div class="cards learn">
+        <article class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/></svg></div>
+          <p>Escribir <em>prompts</em> claros y estructurados que den mejores resultados a la primera.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg></div>
+          <p>Usar Gemini con Google Workspace (Docs, Gmail, Drive) y para investigación con fuentes.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4M9 13h6M9 17h4"/></svg></div>
+          <p>Analizar PDFs y documentos largos con Claude, y organizar tu trabajo con Proyectos y Artifacts.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M7 4v16M17 4v16M3 9h8M13 15h8"/></svg></div>
+          <p>Comparar ambos modelos y elegir el más adecuado para cada tarea.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.5 6H14a4 4 0 0 1 0 8h-4a4 4 0 0 0 0 8"/></svg></div>
+          <p>Diseñar tus propios flujos de trabajo combinando Gemini y Claude.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <p>Usar la IA de forma ética y cuidando la privacidad de tu información.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- AUDIENCE -->
+  <section class="block" id="para-quien" style="padding-top:0">
+    <div class="wrap">
+      <div class="who reveal">
+        <div>
+          <span class="eyebrow"><i class="dot"></i>¿Para quién es?</span>
+          <h2>Profesionales de cualquier área.</h2>
+          <p>Para quienes quieren usar la IA generativa con criterio en su trabajo diario. No necesitas experiencia previa.</p>
+        </div>
+        <ul class="facts">
+          <li><small>Nivel</small>Principiante a intermedio</li>
+          <li><small>Duración</small>3 horas</li>
+          <li><small>Modalidad</small>En vivo por Google Meet</li>
+          <li><small>Incluye</small>Materiales del curso</li>
+          <li class="wide"><small>Necesitas</small>Una computadora con conexión a internet y una cuenta de Google</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAM -->
+  <section class="block" id="programa" style="padding-top:0">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="eyebrow"><i class="dot"></i>Programa</span>
+        <h2>Tres horas. Tres bloques. Cero relleno.</h2>
+      </div>
+      <div class="agenda">
+        <article class="hour reveal">
+          <div class="hour__n"><span class="grad-text">01</span><small>4:00 pm</small></div>
+          <div>
+            <h3>Fundamentos y Gemini</h3>
+            <div class="pills"><span>Cómo funcionan los modelos de lenguaje</span><span>Anatomía de un buen prompt</span><span>Gemini en Docs, Gmail y Drive</span><span>Gems personalizados</span><span>Deep Research</span></div>
+          </div>
+        </article>
+        <article class="hour reveal">
+          <div class="hour__n"><span class="grad-text">02</span><small>5:00 pm</small></div>
+          <div>
+            <h3>Claude a fondo</h3>
+            <div class="pills"><span>Análisis de documentos extensos</span><span>Proyectos con tu propio conocimiento</span><span>Artifacts: tablas, resúmenes y mini-apps</span><span>Estilos de escritura</span><span>Buenas prácticas</span></div>
+          </div>
+        </article>
+        <article class="hour reveal">
+          <div class="hour__n"><span class="grad-text">03</span><small>6:00 pm</small></div>
+          <div>
+            <h3>Flujos de trabajo y práctica</h3>
+            <div class="pills"><span>Gemini vs. Claude: cuándo usar cada uno</span><span>Casos reales</span><span>Práctica guiada con tus tareas</span><span>Ética y privacidad</span><span>Preguntas y respuestas</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOLS -->
+  <section class="block" id="herramientas" style="padding-top:0">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="eyebrow"><i class="dot"></i>Dos herramientas, un método</span>
+        <h2>Lo mejor de cada una, <span class="serif">juntas</span>.</h2>
+      </div>
+      <div class="duo">
+        <article class="tool tool--g reveal">
+          <h3>Gemini</h3>
+          <p class="by">de Google</p>
+          <ul class="checks">
+            <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Integrado en Docs, Gmail y Drive: trabaja donde ya trabajas.</li>
+            <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Investigación con fuentes usando Deep Research.</li>
+            <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Gems: asistentes personalizados para tus tareas frecuentes.</li>
+          </ul>
+        </article>
+        <article class="tool tool--c reveal">
+          <h3>Claude</h3>
+          <p class="by">de Anthropic</p>
+          <ul class="checks">
+            <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Análisis profundo de PDFs y documentos largos.</li>
+            <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Redacción cuidada con tu propio estilo.</li>
+            <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Proyectos y Artifacts para organizar y crear entregables.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSTRUCTOR -->
+  <section class="block" id="instructor" style="padding-top:0">
+    <div class="wrap bio">
+      <div class="bio__img reveal"><img src="hero.jpg" alt="Jaziel Carballo impartiendo la conferencia «IA: Tu ventaja competitiva»" loading="lazy" width="1440" height="962"></div>
+      <div class="reveal">
+        <span class="eyebrow"><i class="dot"></i>Tu instructor</span>
+        <h2>Jaziel Carballo</h2>
+        <p>Doctorando en el Laboratorio Nacional de Geointeligencia de CentroGeo, donde investiga la IA para la preservación del maya yucateco. Docente en la Universidad Anáhuac Mayab.</p>
+        <p>Con más de 10 años de experiencia, se dedica a la capacitación profesional en el uso estratégico de la Inteligencia Artificial.</p>
+        <div class="creds">
+          <span>Gemini Certified Educator · Google</span>
+          <span>Teaching With Purpose · Harvard Business Publishing</span>
+          <span>Maestro en Ingeniería</span>
+          <span>+10 años de experiencia</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="block" id="inscripcion" style="padding-top:0">
+    <div class="wrap">
+      <div class="price-wrap reveal">
+        <div>
+          <span class="eyebrow">Inscripción</span>
+          <h2>Inscríbete y empieza 2027 con un propósito cumplido.</h2>
+          <p class="sub">Pago único · acceso a la sesión en vivo y materiales.</p>
+          <ol class="steps">
+            <li>Paga con Mercado Pago: tarjeta, transferencia, OXXO o saldo.</li>
+            <li>Recibe en tu correo la fecha y el enlace de Google Meet.</li>
+            <li>Conéctate el martes 22 de diciembre a las 4:00 pm.</li>
+          </ol>
+        </div>
+        <div class="ticket">
+          <div class="ticket__price"><b id="price">$499</b><span>MXN</span></div>
+          <p class="once">Pago único</p>
+          <ul class="checks">
+            <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg>3 horas en vivo por Google Meet</li>
+            <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Práctica guiada con tus propias tareas</li>
+            <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Materiales del curso</li>
+            <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Preguntas y respuestas</li>
+          </ul>
+          <a class="btn btn-light" id="pay" href="https://mpago.la/1RvhwJm" target="_blank" rel="noopener">Pagar con Mercado Pago
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <div class="methods"><span>Crédito</span><span>Débito</span><span>Transferencia</span><span>OXXO</span></div>
+          <p class="after">El enlace llega al correo de tu cuenta de Mercado Pago en unos minutos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="preguntas" style="padding-top:0">
+    <div class="wrap">
+      <div class="head center reveal" style="margin-inline:auto;text-align:center">
+        <span class="eyebrow"><i class="dot"></i>Preguntas frecuentes</span>
+        <h2>Antes de inscribirte</h2>
+      </div>
+      <div class="faq reveal">
+        <details><summary>¿Necesito experiencia previa con IA?</summary>
+          <p>No. El curso es de nivel principiante a intermedio y empieza desde los fundamentos.</p></details>
+        <details><summary>¿Qué necesito para tomar el curso?</summary>
+          <p>Solo una computadora con conexión a internet y una cuenta de Google.</p></details>
+        <details><summary>¿Cómo recibo el enlace de la sesión?</summary>
+          <p>Al confirmarse tu pago, te llega automáticamente un correo con la fecha y el enlace de Google Meet, al correo de tu cuenta de Mercado Pago. Si pagas en OXXO, llega cuando se acredita el pago. ¿No te llegó? Escríbeme a <a href="mailto:jaziel.carballo@gmail.com">jaziel.carballo@gmail.com</a>.</p></details>
+        <details><summary>¿Quieres el curso para tu institución?</summary>
+          <p><a href="/contact.html">Contáctame</a> y lo vemos.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final">
+    <div class="wrap reveal">
+      <span class="eyebrow"><i class="dot"></i>Martes 22 de diciembre · 4:00 pm</span>
+      <h2>Tacha un propósito <span class="serif">antes</span> de brindar.</h2>
+      <p>3 horas en vivo · Gemini y Claude · $499 MXN</p>
+      <a class="btn btn-dark" href="#inscripcion">Quiero mi lugar
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Jaziel A. Carballo-Tadeo · Mérida, Yucatán</span>
+    <span><a href="/courses.html">Cursos</a> · <a href="/">jazielcarballo.com</a> · <a href="mailto:jaziel.carballo@gmail.com">jaziel.carballo@gmail.com</a></span>
+  </div>
+</footer>
+
+<div class="mbar" id="mbar">
+  <div><b>$499 MXN</b>22 dic · 4:00 pm</div>
+  <a class="btn btn-dark" href="#inscripcion">Inscríbete</a>
+</div>
+
+<script>
+(function () {
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // Nav border + mobile CTA bar
+  var nav = document.getElementById("nav"), mbar = document.getElementById("mbar"), ins = document.getElementById("inscripcion");
+  function onScroll() {
+    var y = window.scrollY;
+    nav.classList.toggle("scrolled", y > 8);
+    var r = ins.getBoundingClientRect();
+    var inPricing = r.top < window.innerHeight && r.bottom > 0;
+    mbar.classList.toggle("show", y > 500 && !inPricing);
+  }
+  window.addEventListener("scroll", onScroll, { passive: true }); onScroll();
+
+  // Reveal on scroll
+  var els = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window && !reduce) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+    }, { threshold: .12 });
+    els.forEach(function (el) { io.observe(el); });
+  } else { els.forEach(function (el) { el.classList.add("in"); }); }
+
+  // Countdown to Tue 22 Dec 2026, 4:00 pm Mexico City (UTC-6)
+  var target = Date.UTC(2026, 11, 22, 22, 0, 0), end = Date.UTC(2026, 11, 23, 1, 0, 0);
+  var pad = function (n) { return String(n).padStart(2, "0"); };
+  function tick() {
+    var now = Date.now(), diff = target - now;
+    if (diff <= 0) {
+      document.getElementById("count").hidden = true;
+      document.getElementById("count-title").textContent = now < end ? "La sesión está en curso." : "Esta edición ya se realizó.";
+      document.getElementById("count-sub").innerHTML = 'Escríbeme a <a href="mailto:jaziel.carballo@gmail.com" style="color:#fff">jaziel.carballo@gmail.com</a> para enterarte de la próxima fecha.';
+      return;
+    }
+    var s = Math.floor(diff / 1000);
+    document.getElementById("cd-d").textContent = pad(Math.floor(s / 86400));
+    document.getElementById("cd-h").textContent = pad(Math.floor(s % 86400 / 3600));
+    document.getElementById("cd-m").textContent = pad(Math.floor(s % 3600 / 60));
+    document.getElementById("cd-s").textContent = pad(s % 60);
+    setTimeout(tick, 1000);
+  }
+  tick();
+
+  // Confetti when the AI resolution is checked
+  var goal = document.getElementById("ai-goal");
+  var colors = ["#3D6BFF", "#8B5CF6", "#FF7A3D", "#F4C86A", "#0B0B12"];
+  goal.addEventListener("change", function () {
+    if (!goal.checked || reduce) return;
+    var r = goal.parentElement.getBoundingClientRect();
+    var x0 = r.left + 24, y0 = r.top + r.height / 2;
+    for (var i = 0; i < 36; i++) {
+      var p = document.createElement("i");
+      p.className = "confetti";
+      p.style.background = colors[i % colors.length];
+      document.body.appendChild(p);
+      var a = Math.random() * Math.PI * 2, v = 80 + Math.random() * 160;
+      var dx = Math.cos(a) * v, dy = Math.sin(a) * v - 120;
+      p.animate([
+        { transform: "translate(" + x0 + "px," + y0 + "px) rotate(0deg)", opacity: 1 },
+        { transform: "translate(" + (x0 + dx) + "px," + (y0 + dy + 220) + "px) rotate(" + (Math.random() * 720 - 360) + "deg)", opacity: 0 }
+      ], { duration: 1100 + Math.random() * 500, easing: "cubic-bezier(.2,.7,.4,1)" }).onfinish = (function (el) { return function () { el.remove(); }; })(p);
+    }
+  });
+})();
+</script>
+</body>
+</html>
